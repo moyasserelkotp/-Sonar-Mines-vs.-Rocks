@@ -1,6 +1,7 @@
 # 🚢 SONAR Rock vs Mine Detection
 
 <div align="center">
+<img width="847" height="628" alt="image" src="https://github.com/user-attachments/assets/d484fe10-5b1b-468b-9738-02cf21679a44" />
 
 ![Python](https://img.shields.io/badge/python-3.8%2B-blue.svg)
 ![Scikit-learn](https://img.shields.io/badge/scikit--learn-latest-orange.svg)
